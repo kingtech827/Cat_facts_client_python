@@ -1,0 +1,4 @@
+requests
+pytest
+mypy
+wemake-python-styleguide==0.19.2
